@@ -1,0 +1,22 @@
+{
+  "blocks": {
+    "classic-1": {
+      "createdAt": "2026-04-01T06:00:47.554202853Z",
+      "disabled": false,
+      "name": "classic-1",
+      "version": "latest"
+    },
+    "fingerprint-1": {
+      "createdAt": "2026-04-01T06:00:47.554202853Z",
+      "disabled": false,
+      "name": "fingerprint-1",
+      "version": "latest"
+    },
+    "validate-1": {
+      "createdAt": "2026-04-01T06:00:47.554202853Z",
+      "disabled": false,
+      "name": "validate-1",
+      "version": "latest"
+    }
+  }
+}

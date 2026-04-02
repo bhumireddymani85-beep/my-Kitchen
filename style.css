@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400;500&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: white;
+}
+
+/* LOADER */
+
+
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.brand h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3.5rem;
+  color: #ffd6b0;
+}
+
+.brand p {
+  font-size: 1.1rem;
+  opacity: .9;
+}
+
+.bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  animation: zoom 20s infinite alternate;
+  z-index: -2;
+}
+
+.hero::after,
+.section::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,.45);
+  z-index: -1;
+}
+
+@keyframes zoom {
+  to { transform: scale(1.15); }
+}
+
+/* CARD */
+.card {
+  width: 260px;
+  padding: 1.4rem;
+  border-radius: 18px;
+  backdrop-filter: blur(12px);
+  background: rgba(255,255,255,.12);
+  cursor: pointer;
+  transition: .4s;
+  position: relative;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card h3 {
+  font-family: 'Playfair Display', serif;
+  color: #ffd6b0;
+}
+
+.arrow {
+  position: absolute;
+  bottom: 15px;
+  right: 15px;
+  background: #ff7a18;
+  padding: 10px;
+  border-radius: 50%;
+}
+
+/* SECTIONS */
+.section {
+  display: none;
+  position: relative;
+  min-height: 100vh;
+  padding: 120px 10%;
+  text-align: center;
+}
+
+.section h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  color: #ffd6b0;
+}
+
+/* MENU */
+.menu-grid {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+  gap: 20px;
+}
+
+.menu-card {
+  padding: 20px;
+  border-radius: 14px;
+  background: rgba(255,255,255,.15);
+  backdrop-filter: blur(8px);
+}
+
+/* CONTACT */
+.contact {
+  margin-top: 30px;
+  line-height: 2;
+}
+
+.contact a {
+  color: #ffd6b0;
+  text-decoration: none;
+}
+
+/* BUTTON */
+.back {
+  margin-top: 40px;
+  padding: 14px 35px;
+  border-radius: 30px;
+  border: none;
+  background: #ff7a18;
+  color: white;
+  cursor: pointer;
+}

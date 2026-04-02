@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mani’s Kitchen</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+
+
+
+<!-- HOME -->
+<div class="hero" id="home">
+  <div class="bg" id="homeBg"></div>
+
+  <div class="brand">
+    <h1>Mani’s Kitchen</h1>
+    <p>Peaceful food • Fresh cooking • Honest taste</p>
+  </div>
+
+  <div class="card" onclick="openSection('menu')">
+    <h3>Signature Menu</h3>
+    <p>Our best-loved dishes</p>
+    <div class="arrow">➜</div>
+  </div>
+
+  <div class="card" onclick="openSection('story')">
+    <h3>Our Story</h3>
+    <p>From a small kitchen dream</p>
+    <div class="arrow">➜</div>
+  </div>
+
+  <div class="card" onclick="openSection('visit')">
+    <h3>Visit Us</h3>
+    <p>Come, relax & connect</p>
+    <div class="arrow">➜</div>
+  </div>
+</div>
+
+<!-- MENU -->
+<section class="section" id="menu">
+  <div class="bg"></div>
+  <h1>Signature Menu</h1>
+
+  <div class="menu-grid">
+    <div class="menu-card">🍗 Chicken Dum Biryani</div>
+    <div class="menu-card">🥘 Paneer Butter Masala</div>
+    <div class="menu-card">🍚 Veg Fried Rice</div>
+    <div class="menu-card">🍖 Mutton Curry</div>
+    <div class="menu-card">🍲 Chicken Curry</div>
+    <div class="menu-card">🥗 Fresh Veg Meals</div>
+    <div class="menu-card">🥙 Roti & Butter Naan</div>
+    <div class="menu-card">🍨 Homemade Desserts</div>
+  </div>
+
+  <button class="back" onclick="goHome()">Back</button>
+</section>
+
+<!-- STORY -->
+<section class="section" id="story">
+  <div class="bg"></div>
+  <h1>Our Story</h1>
+  <p>
+    Mani’s Kitchen started with one simple idea —
+    serve food the way we cook at home.
+    Calm mornings, slow cooking, fresh ingredients
+    and recipes passed with love.
+  </p>
+  <button class="back" onclick="goHome()">Back</button>
+</section>
+
+<!-- VISIT -->
+<section class="section" id="visit">
+  <div class="bg"></div>
+  <h1>Visit Us</h1>
+
+  <div class="contact">
+    <p>📍 Location: Your City, India</p>
+    <p>📞 Phone: <a href="tel:+919999999999">+91 99999 99999</a></p>
+    <p>📧 Email: <a href="mailto:maniskitchen@email.com">maniskitchen@email.com</a></p>
+    <p>⏰ Open: 11 AM – 11 PM (All Days)</p>
+  </div>
+
+  <button class="back" onclick="goHome()">Back</button>
+</section>
+
+    <!-- page content -->
+
+    <script src="script.js"></script>
+</body>
+</html>
+
